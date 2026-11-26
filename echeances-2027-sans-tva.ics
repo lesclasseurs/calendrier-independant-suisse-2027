@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Les Classeurs//Echeances 2027//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lesclasseurs-20270110-avs-0@lesclasseurs.ch
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Acompte AVS du 4e trimestre 2026 (échéance indicative)
+DESCRIPTION:Acomptes de cotisations AVS : en principe dans les 10 jours après la fin du trimestre. Votre caisse indique ses dates sur ses factures. (lesclasseurs.ch)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Acompte AVS du 4e trimestre 2026 (échéance indicative)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesclasseurs-20270301-impots-1@lesclasseurs.ch
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Impôts : vérifier le délai de déclaration de votre canton
+DESCRIPTION:Le délai de dépôt varie selon le canton \; une prolongation se demande en général avant l'échéance. (lesclasseurs.ch)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Impôts : vérifier le délai de déclaration de votre canton
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesclasseurs-20270410-avs-2@lesclasseurs.ch
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Acompte AVS du 1er trimestre 2027 (échéance indicative)
+DESCRIPTION:10 jours après la fin du trimestre. (lesclasseurs.ch)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Acompte AVS du 1er trimestre 2027 (échéance indicative)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesclasseurs-20270710-avs-3@lesclasseurs.ch
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Acompte AVS du 2e trimestre 2027 (échéance indicative)
+DESCRIPTION:10 jours après la fin du trimestre. (lesclasseurs.ch)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Acompte AVS du 2e trimestre 2027 (échéance indicative)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesclasseurs-20271010-avs-4@lesclasseurs.ch
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Acompte AVS du 3e trimestre 2027 (échéance indicative)
+DESCRIPTION:10 jours après la fin du trimestre. (lesclasseurs.ch)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Acompte AVS du 3e trimestre 2027 (échéance indicative)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesclasseurs-20271231-p3a-5@lesclasseurs.ch
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:3e pilier a : dernier jour pour verser sur l'année 2027
+DESCRIPTION:Seuls les versements arrivés sur le compte avant fin décembre comptent pour l'année. Prévoyez quelques jours bancaires. (lesclasseurs.ch)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3e pilier a : dernier jour pour verser sur l'année 2027
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
