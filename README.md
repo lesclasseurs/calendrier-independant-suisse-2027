@@ -1,5 +1,7 @@
 # Calendrier 2027 des échéances d'un indépendant en Suisse (.ics)
 
+**Télécharger directement :** [sans TVA](https://github.com/lesclasseurs/calendrier-independant-suisse-2027/releases/latest/download/echeances-2027-sans-tva.ics) · [TVA semestrielle](https://github.com/lesclasseurs/calendrier-independant-suisse-2027/releases/latest/download/echeances-2027-tva-semestrielle.ics) · [TVA trimestrielle](https://github.com/lesclasseurs/calendrier-independant-suisse-2027/releases/latest/download/echeances-2027-tva-trimestrielle.ics)
+
 Fichiers de calendrier à importer dans Google Agenda, Outlook, Apple Calendrier ou Thunderbird. Chaque date porte un rappel 7 jours avant.
 
 | Fichier | Contenu |
